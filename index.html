@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Infosikkerhet Quizlet</title>
+  <meta
+    name="description"
+    content="Quizlet-lignende øvingsside for informasjonssikkerhet med flashcards, quiz, eksamensmodus og progresjon."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+  <div class="app-shell">
+
+    <aside class="sidebar">
+      <div class="sidebar__top">
+        <h1 class="logo">InfoQuiz</h1>
+        <p class="logo-subtitle">Øv på infosikkerhet</p>
+      </div>
+
+      <nav class="sidebar__nav" aria-label="Hovednavigasjon">
+        <ul>
+          <li><a href="#dashboard" class="nav-link active">Dashboard</a></li>
+          <li><a href="#flashcards" class="nav-link">Flashcards</a></li>
+          <li><a href="#quiz" class="nav-link">Quiz</a></li>
+          <li><a href="#exam-mode" class="nav-link">Eksamen</a></li>
+          <li><a href="#topics" class="nav-link">Temaer</a></li>
+          <li><a href="#progress" class="nav-link">Progresjon</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__bottom">
+        <div class="profile-card">
+          <div class="profile-card__avatar">K</div>
+          <div>
+            <p class="profile-card__name">Kheibar</p>
+            <p class="profile-card__status">Klar for øving</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <header class="topbar">
+        <div class="topbar__left">
+          <h2 class="page-title">Infosikkerhet Øvingsplattform</h2>
+          <p class="page-subtitle">
+            Flashcards, quiz og eksamensøving samlet på ett sted
+          </p>
+        </div>
+
+        <div class="topbar__right">
+          <form class="searchbar" role="search">
+            <label for="global-search" class="sr-only">Søk i temaer og spørsmål</label>
+            <input
+              type="search"
+              id="global-search"
+              name="global-search"
+              placeholder="Søk etter tema, f.eks. DNS, XSS, AES..."
+            />
+            <button type="submit">Søk</button>
+          </form>
+        </div>
+      </header>
+
+      <section id="dashboard" class="section dashboard">
+        <div class="hero-card">
+          <div class="hero-card__content">
+            <p class="eyebrow">TK2100 / TK2101</p>
+            <h2>Øv smartere på hele pensum</h2>
+            <p>
+              Bruk flashcards for begreper, quiz for raske tester og eksamensmodus
+              for lengre drøftingsoppgaver. Hele siden er bygd for at du skal kunne
+              pugge effektivt og se hva du sliter mest med.
+            </p>
+
+            <div class="hero-card__actions">
+              <a href="#flashcards" class="btn btn--primary">Start flashcards</a>
+              <a href="#quiz" class="btn btn--secondary">Ta quiz</a>
+            </div>
+          </div>
+
+          <div class="hero-card__stats">
+            <article class="stat-card">
+              <p class="stat-card__label">Temaer</p>
+              <h3 class="stat-card__value">10+</h3>
+            </article>
+
+            <article class="stat-card">
+              <p class="stat-card__label">Flashcards</p>
+              <h3 class="stat-card__value">100+</h3>
+            </article>
+
+            <article class="stat-card">
+              <p class="stat-card__label">Quiz-spørsmål</p>
+              <h3 class="stat-card__value">50+</h3>
+            </article>
+
+            <article class="stat-card">
+              <p class="stat-card__label">Mestring</p>
+              <h3 class="stat-card__value">0%</h3>
+            </article>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="overview-card">
+            <h3>Fortsett der du slapp</h3>
+            <p>Sist jobbet du med nettverkssikkerhet og DNS.</p>
+            <button class="btn btn--primary" type="button">Fortsett øving</button>
+          </article>
+
+          <article class="overview-card">
+            <h3>Dagens fokus</h3>
+            <ul>
+              <li>CIA-modellen</li>
+              <li>Kryptering</li>
+              <li>Nettverkssikkerhet</li>
+            </ul>
+          </article>
+
+          <article class="overview-card">
+            <h3>Vanskelige temaer</h3>
+            <ul>
+              <li>DNS cache poisoning</li>
+              <li>CSRF vs XSS</li>
+              <li>IPSec og VPN</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="flashcards" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Modus 1</p>
+            <h2>Flashcards</h2>
+            <p>Repeter begreper, definisjoner og forskjeller.</p>
+          </div>
+
+          <div class="section-controls">
+            <label for="flashcard-topic">Velg tema</label>
+            <select id="flashcard-topic" name="flashcard-topic">
+              <option value="all">Alle temaer</option>
+              <option value="cia">CIA og grunnbegreper</option>
+              <option value="crypto">Kryptering</option>
+              <option value="malware">Malware</option>
+              <option value="network">Nettverkssikkerhet</option>
+              <option value="web">Websikkerhet</option>
+              <option value="privacy">Personvern</option>
+              <option value="drm">DRM og opphavsrett</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flashcard-stage">
+          <article class="flashcard" data-card-id="1">
+            <div class="flashcard__meta">
+              <span class="tag">CIA</span>
+              <span class="card-counter">1 / 100</span>
+            </div>
+
+            <div class="flashcard__body">
+              <div class="flashcard__front">
+                <h3>Hva står CIA for i informasjonssikkerhet?</h3>
+                <p class="flashcard__hint">Tenk på de tre viktigste prinsippene.</p>
+              </div>
+
+              <div class="flashcard__back">
+                <h3>Svar</h3>
+                <p>
+                  CIA står for Confidentiality, Integrity og Availability, altså
+                  konfidensialitet, integritet og tilgjengelighet.
+                </p>
+              </div>
+            </div>
+
+            <div class="flashcard__actions">
+              <div class="quiz-card__actions">
+  <button type="button" id="quiz-prev" class="btn btn--secondary">Forrige</button>
+  <button type="button" id="quiz-check" class="btn btn--primary">Sjekk svar</button>
+  <button type="button" id="quiz-next" class="btn btn--secondary">Neste</button>
+</div>
+
+<div id="quiz-result"></div>
+              <button type="button" class="btn btn--secondary">Forrige</button>
+              <button type="button" class="btn btn--primary">Vis svar</button>
+              <button type="button" class="btn btn--secondary">Neste</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="study-actions">
+          <button type="button" class="btn btn--ghost">Marker som vanskelig</button>
+          <button type="button" class="btn btn--ghost">Lag favoritt</button>
+          <button type="button" class="btn btn--ghost">Bland kort</button>
+        </div>
+      </section>
+
+      <section id="quiz" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Modus 2</p>
+            <h2>Quiz</h2>
+            <p>Test deg selv med multiple choice og få poengsum.</p>
+          </div>
+
+          <div class="section-controls">
+            <label for="quiz-topic">Tema</label>
+            <select id="quiz-topic" name="quiz-topic">
+              <option value="all">Alle temaer</option>
+              <option value="network">Nettverk</option>
+              <option value="malware">Malware</option>
+              <option value="crypto">Kryptering</option>
+              <option value="web">Websikkerhet</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="quiz-layout">
+          <form class="quiz-card" id="quiz-form">
+            <div class="quiz-card__header">
+              <span class="tag">Nettverk</span>
+              <span class="card-counter">Spørsmål 1 / 10</span>
+            </div>
+
+            <h3>Hva står DNS for?</h3>
+
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="q1" value="a" />
+                <span>Dynamic Network Security</span>
+              </label>
+
+              <label class="quiz-option">
+                <input type="radio" name="q1" value="b" />
+                <span>Domain Name System</span>
+              </label>
+
+              <label class="quiz-option">
+                <input type="radio" name="q1" value="c" />
+                <span>Data Naming Structure</span>
+              </label>
+
+              <label class="quiz-option">
+                <input type="radio" name="q1" value="d" />
+                <span>Distributed Network Session</span>
+              </label>
+            </div>
+
+            <div class="quiz-card__actions">
+              <button type="button" class="btn btn--secondary">Forrige</button>
+              <button type="button" class="btn btn--primary">Sjekk svar</button>
+              <button type="button" class="btn btn--secondary">Neste</button>
+            </div>
+          </form>
+
+          <aside class="quiz-sidebar">
+            <article class="mini-card">
+              <h4>Status</h4>
+              <p>Riktige svar: <strong>0</strong></p>
+              <p>Feil svar: <strong>0</strong></p>
+            </article>
+
+            <article class="mini-card">
+              <h4>Quiz-flyt</h4>
+              <p>Her kan du senere vise score, tid brukt og progresjon.</p>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <section id="exam-mode" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Modus 3</p>
+            <h2>Eksamensmodus</h2>
+            <p>Øv på lengre svar, definisjoner og drøftingsoppgaver.</p>
+          </div>
+        </div>
+
+        <div class="exam-grid">
+          <article class="exam-card">
+            <div class="exam-card__top">
+              <span class="tag">Kortsvar</span>
+              <span class="difficulty difficulty--easy">Lett</span>
+            </div>
+
+            <h3>Definer informasjonssikkerhet med utgangspunkt i CIA-modellen.</h3>
+            <textarea
+              name="exam-answer-1"
+              id="exam-answer-1"
+              placeholder="Skriv svaret ditt her..."
+            ></textarea>
+
+            <div class="exam-card__actions">
+              <button type="button" class="btn btn--secondary">Vis hint</button>
+              <button type="button" class="btn btn--primary">Lagre utkast</button>
+            </div>
+          </article>
+
+          <article class="exam-card">
+            <div class="exam-card__top">
+              <span class="tag">Drøfting</span>
+              <span class="difficulty difficulty--hard">Vanskelig</span>
+            </div>
+
+            <h3>
+              Forklar hva Stuxnet var, hva som ble angrepet, hvem som trolig stod
+              bak, og drøft et fremtidig skrekkscenario.
+            </h3>
+            <textarea
+              name="exam-answer-2"
+              id="exam-answer-2"
+              placeholder="Skriv drøftingssvaret ditt her..."
+            ></textarea>
+
+            <div class="exam-card__actions">
+              <button type="button" class="btn btn--secondary">Vis struktur</button>
+              <button type="button" class="btn btn--primary">Lagre utkast</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="topics" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Pensum</p>
+            <h2>Temaoversikt</h2>
+            <p>Velg et tema og øv målrettet.</p>
+          </div>
+        </div>
+
+        <div class="topics-grid">
+          <article class="topic-card">
+            <h3>Introduksjon og CIA</h3>
+            <p>Grunnbegreper, AAA, sikkerhetsprinsipper og definisjoner.</p>
+            <button type="button" class="btn btn--secondary">Åpne</button>
+          </article>
+
+          <article class="topic-card">
+            <h3>Kryptering</h3>
+            <p>AES, RSA, hashing, nøkler, OpenSSL og hybrid kryptering.</p>
+            <button type="button" class="btn btn--secondary">Åpne</button>
+          </article>
+
+          <article class="topic-card">
+            <h3>Operativsystem</h3>
+            <p>Prosesser, tråder, rettigheter, 0-day, buffer overflow og rootkits.</p>
+            <button type="button" class="btn btn--secondary">Åpne</button>
+          </article>
+
+          <article class="topic-card">
+            <h3>Personvern</h3>
+            <p>GDPR, Datatilsynet, overvåkning og big data.</p>
+            <button type="button" class="btn btn--secondary">Åpne</button>
+          </article>
+
+          <article class="topic-card">
+            <h3>Malware</h3>
+            <p>Virus, ormer, trojanere, rootkits, botnets og payload.</p>
+            <button type="button" class="btn btn--secondary">Åpne</button>
+          </article>
+
+          <article class="topic-card">
+            <h3>Nettverkssikkerhet</h3>
+            <p>ARP, spoofing, DNS, TCP-angrep, VPN, IDS og brannmurer.</p>
+            <button type="button" class="btn btn--secondary">Åpne</button>
+          </article>
+
+          <article class="topic-card">
+            <h3>Websikkerhet</h3>
+            <p>XSS, CSRF, SQL injection, cookies, phishing og session hijacking.</p>
+            <button type="button" class="btn btn--secondary">Åpne</button>
+          </article>
+
+          <article class="topic-card">
+            <h3>DRM og spam</h3>
+            <p>Opphavsrett, patent, DRM, DKIM, spam og greylisting.</p>
+            <button type="button" class="btn btn--secondary">Åpne</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="progress" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Statistikk</p>
+            <h2>Progresjon</h2>
+            <p>Her kan du følge med på hva du har øvd på.</p>
+          </div>
+        </div>
+
+        <div class="progress-grid">
+          <article class="progress-card">
+            <h3>Fullførte flashcards</h3>
+            <p class="progress-value">0 / 100</p>
+            <div class="progress-bar">
+              <div class="progress-bar__fill" style="width: 0%;"></div>
+            </div>
+          </article>
+
+          <article class="progress-card">
+            <h3>Quiz-score</h3>
+            <p class="progress-value">0%</p>
+            <div class="progress-bar">
+              <div class="progress-bar__fill" style="width: 0%;"></div>
+            </div>
+          </article>
+
+          <article class="progress-card">
+            <h3>Mest øvde tema</h3>
+            <p class="progress-value">Ingen enda</p>
+          </article>
+
+          <article class="progress-card">
+            <h3>Vanskeligste tema</h3>
+            <p class="progress-value">Ingen enda</p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Infosikkerhet Quizlet – bygget for øving i HTML, CSS og JavaScript.</p>
+      </footer>
+    </main>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
